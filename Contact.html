@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: #251C48;
+      color: #F6F3FF;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navigation */
+    .nav-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      background-color: #2A225A;
+      padding: 14px 0 10px;
+      box-shadow: 0 4px 12px rgba(50,30,90,0.25);
+      z-index: 1000;
+    }
+
+    .nav-item {
+      background-color: #3E2C78;
+      padding: 12px 28px;
+      border-radius: 12px;
+      color: #FFD966;
+      font-weight: bold;
+      font-size: 1.08em;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.13);
+      transition: transform 0.2s, background-color 0.2s, color 0.2s;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .nav-item:hover,
+    .nav-item.active {
+      background-color: #BFA3E3;
+      color: #2A225A;
+      transform: scale(1.07);
+    }
+
+    /* Contact Box */
+    .contact-box {
+      max-width: 600px;
+      margin: 120px auto 40px auto;
+      background-color: #2F2560;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 6px 32px #BFA3E322;
+    }
+
+    h1 {
+      text-align: center;
+      color: #FFD966;
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #FFD966;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 24px;
+      border-radius: 8px;
+      border: none;
+      background-color: #3E2C78;
+      color: #F6F3FF;
+      font-size: 1em;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid #BFA3E3;
+    }
+
+    button {
+      background-color: #FFD966;
+      color: #2A225A;
+      font-weight: bold;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: #BFA3E3;
+      color: #251C48;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      .contact-box {
+        margin: 100px 16px;
+        padding: 24px;
+      }
+
+      h1 {
+        font-size: 1.4em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="nav-container">
+    <div class="nav-item" onclick="location.href='Home.html'">🏠 Home</div>
+    <div class="nav-item" onclick="location.href='About.html'">👤 About</div>
+    <div class="nav-item active">📬 Contact</div>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="contact-box">
+    <h1>📬 Get in Touch</h1>
+    <form action="mailto:your-email@example.com" method="POST" enctype="text/plain">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="message">Your Message:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+</body>
+</html>

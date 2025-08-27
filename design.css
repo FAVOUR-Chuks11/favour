@@ -1,0 +1,226 @@
+body {
+    background-color: #1F1535; /* Updated deep indigo */
+    color: #FFFFFF; /* Improved readability */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 700px;
+    margin: 32px auto;
+    background: #2A1D4F; /* Richer purple */
+    border-radius: 16px;
+    box-shadow: 2px 4px 24px rgba(156, 64, 197, 0.33);
+    padding: 32px 24px;
+}
+
+h1 {
+    color: #9C40C5; /* Vibrant violet */
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 24px;
+    text-shadow: 0 2px 8px #0002;
+    font-size: 2.1em;
+}
+
+h2 {
+    color: #FFBB33; /* Softer gold */
+    text-align: center;
+    margin-top: 0;
+}
+
+p {
+    color: #D1C4E9;
+    font-size: 1.18em;
+    margin-bottom: 36px;
+    line-height: 1.6;
+}
+
+a {
+    color: #FFD966;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.08em;
+    transition: color 0.2s;
+    border-bottom: 1.5px dotted #FFD966;
+    padding-bottom: 2px;
+}
+
+a:hover {
+    color: #D1B1F1;
+    border-bottom: 1.5px solid #D1B1F1;
+}
+
+.next-button {
+    background-color: #9C40C5;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(255, 187, 51, 0.3);
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+    margin-top: 16px;
+}
+
+.next-button:hover {
+    background-color: #FFBB33;
+    color: #2A1D4F;
+    transform: scale(1.05);
+}
+
+img {
+    display: block;
+    margin: 0 auto 24px auto;
+    padding: 10px;
+    border: 5px solid #9C40C5;
+    border-radius: 16px;
+    background: #322548;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 4px 24px #0003;
+}
+
+.footer {
+    text-align: center;
+    color: #FFBB33;
+    margin: 32px 0 16px 0;
+    font-size: 1.1em;
+    letter-spacing: 1px;
+}
+
+.nav-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    background-color: #231A3C;
+    padding: 14px 0 10px 0;
+    box-shadow: 0 4px 12px rgba(50,30,90,0.25);
+    z-index: 1000;
+}
+
+.nav-item {
+    background-color: #3A2A6B;
+    padding: 12px 28px;
+    border-radius: 12px;
+    color: #FFD966;
+    font-weight: bold;
+    font-size: 1.08em;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.13);
+    transition: transform 0.2s, background-color 0.2s, color 0.2s;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.nav-item:hover, .nav-item.active {
+    background-color: #D1B1F1;
+    color: #2A1D4F;
+    transform: scale(1.07);
+}
+
+.main-content {
+    max-width: 650px;
+    margin: 110px auto 0 auto;
+    background: #2A1D4F;
+    border-radius: 18px;
+    box-shadow: 0 6px 32px rgba(191, 163, 227, 0.13);
+    padding: 38px 28px 32px 28px;
+    text-align: center;
+    animation: fadeIn 1.2s;
+}
+
+.learning-table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background-color: #3A2A6B;
+    color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.learning-table th,
+.learning-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #5D45A0;
+}
+
+.learning-table thead {
+    background-color: #231A3C;
+}
+
+.learning-table code {
+    background-color: #5D45A0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+.fade-text {
+    animation: fadeIn 2s ease-in-out;
+    font-size: 30px;
+    color: #9C40C5;
+    text-align: center;
+}
+
+.p1, .p2 {
+    text-align: center;
+}
+
+.centered {
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .main-content {
+        margin: 90px 8px 0 8px;
+        padding: 22px 8px 18px 8px;
+    }
+    .nav-container {
+        gap: 10px;
+        font-size: 0.98em;
+    }
+    h1 {
+        font-size: 1.3em;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 18px 6px;
+    }
+    .next-button {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+}
+
+@media (max-width: 500px) {
+    .nav-item {
+        padding: 8px 16px;
+        font-size: 0.95em;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
